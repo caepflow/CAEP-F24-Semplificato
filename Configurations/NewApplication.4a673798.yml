@@ -1,0 +1,19 @@
+id: 20046fe1-0021-4bab-a8ec-d0521486d69c
+type: application
+interactions:
+- targetId: 33639f05-bc17-4cc6-b4fb-39331278ac00
+  type: service
+  level: component
+- targetId: 72696a86-5176-44eb-a816-b898b9ae535b
+  type: domain
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    18753430-5b0f-423b-b81d-608a47beda9b:
+      x: 140
+      y: 124.5
+name: NewApplication
+description: Description for NewApplication
+baseApiUrl: ca/baseapi
